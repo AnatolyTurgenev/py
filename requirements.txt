@@ -1,0 +1,17 @@
+# requirements.txt
+# Các thư viện cần thiết cho hệ thống quản lý khách sạn
+
+# Kết nối Oracle Database
+oracledb>=1.4.0
+
+# Xuất báo cáo Excel
+openpyxl>=3.1.0
+
+# Xuất báo cáo Word  
+python-docx>=1.1.0
+
+# GUI (đã có sẵn trong Python - không cần cài)
+# tkinter - built-in
+
+# Cài đặt tất cả cùng lúc:
+# pip install oracledb openpyxl python-docx
